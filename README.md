@@ -1,2 +1,3 @@
 # Hand_Gesture_Controlled_bot
 
+Hand Gesture Controlled Robot is a wireless robotic system that translates real-time hand movements into motion commands. An MPU6050 IMU captures tilt and rotation data, which is processed by an Arduino Uno/Nano and transmitted using the NRF24L01 (2.4 GHz RF module) via SPI communication. The receiver Arduino decodes the gesture data and drives DC motors through an L298N dual H-bridge motor driver using PWM for speed and direction control. The project demonstrates effective integration of I2C, SPI, and PWM protocols in embedded systems. Applications include robotics, assistive technology, and gesture-based control systems.
